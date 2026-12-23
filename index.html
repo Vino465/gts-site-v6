@@ -1,0 +1,273 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Global Trust School</title>
+  <meta name="description" content="Global Trust School: where tradition meets technology.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Hanken+Grotesk:wght@300;400;500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- PRELOADER -->
+  <div class="loader" aria-hidden="true">
+    <span class="count">0</span>
+    <span class="loader-label">Global Educational And Charitable Trust.</span>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="nav">
+    <a class="logo" href="#top">GTS</a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#learn">Academics</a>
+      <a href="#stories">Community</a>
+      <a href="#campus">Campus</a>
+    </nav>
+  </header>
+
+  <a class="pill nav-cta" href="#apply">Contact Us</a>
+
+  <main id="top">
+
+    <!-- 1. LOGO MASK FILM -->
+    <section class="mh" id="learn">
+      <div class="mh-pin">
+
+        <video autoplay muted loop playsinline preload="auto">
+          <source src="media/video/hero.mp4" type="video/mp4">
+        </video>
+
+        <!-- light layer; the logo is black on it, and the screen blend lets the film show through the logo -->
+        <div class="mh-cover" aria-hidden="true"><img class="mh-logo" src="media/img/gts-logo-mask.svg" alt=""></div>
+
+        <h2 class="sr">Learn at Global Trust School</h2>
+
+        <p class="mh-note">Scroll to step inside</p>
+        <p class="mh-after">Where Tradition meets Excellence.</p>
+
+      </div>
+    </section>
+
+    <!-- 2. HERO: interactive 3D model of the school building (model.js) -->
+    <section id="heroSection" class="hero" aria-label="Interactive model of the school building">
+
+      <canvas id="stage" tabindex="0" role="img" aria-label="Interactive 3D model of the Global Trust School building. Drag to turn it, or use the left and right arrow keys."></canvas>
+
+      <!-- shown instead of the model if the browser cannot run WebGL -->
+      <img class="hero-fallback" src="media/img/building-corner.webp" alt="Global Trust School: a three-storey grey brick building with a double-height open porch and a green stair tower">
+
+      <div class="hero-copy">
+        <h1 class="hero-title">
+          <span class="ln"><span>Building strong</span></span>
+          <span class="ln"><span>foundations for</span></span>
+          <span class="ln"><span>tomorrow's leaders.</span></span>
+        </h1>
+      </div>
+
+      <p class="drag-hint" aria-hidden="true">Drag to turn the building</p>
+
+    </section>
+
+    <!-- 3. CIRCLE REVEAL -->
+    <section class="reveal">
+
+      <div class="reveal-a">
+        <p class="big">
+          CBSE curriculum.<br>
+          Up to Grade IX.<br>
+          Two years strong.
+        </p>
+      </div>
+
+      <div class="reveal-b">
+        <p class="big dark">
+          Strong values.<br>
+          Structured learning.<br>
+          Every single day.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- 4. WORD SWAP -->
+    <section class="swap">
+
+      <p class="swap-lead">Here, students learn to</p>
+
+      <div class="swap-words">
+        <span>inquire.</span>
+        <span>reason.</span>
+        <span>create.</span>
+        <span>collaborate.</span>
+        <span>lead.</span>
+      </div>
+
+    </section>
+
+    <!-- 5. OUTLINE MARQUEE -->
+    <div class="outline" aria-hidden="true">
+
+      <div class="outline-in">
+        <span>Science</span>
+        <span>Arts</span>
+        <span>Languages</span>
+        <span>Sport</span>
+        <span>Service</span>
+
+        <span>Science</span>
+        <span>Arts</span>
+        <span>Languages</span>
+        <span>Sport</span>
+        <span>Service</span>
+      </div>
+
+    </div>
+
+    <!-- 6. STUDENT STORIES -->
+    <section class="stories" id="stories">
+
+      <div class="st-head">
+
+        <h2>Voices from our campus</h2>
+
+        <div class="st-btns">
+          <button class="arrow" data-dir="-1" aria-label="Previous stories">&larr;</button>
+          <button class="arrow" data-dir="1" aria-label="Next stories">&rarr;</button>
+        </div>
+
+      </div>
+
+      <div class="st-row" tabindex="0" aria-label="Student story videos">
+
+        <article class="story">
+          <video muted loop playsinline preload="none" poster="media/img/students.jpg" data-src="media/video/story.mp4"></video>
+          <button class="mute" aria-label="Unmute Amara's story">Sound off</button>
+          <p>Amara, grade 9<br><span>Why I joined the radio club</span></p>
+        </article>
+
+        <article class="story">
+          <video muted loop playsinline preload="none" poster="media/img/lab.jpg" data-src="media/video/story.mp4"></video>
+          <button class="mute" aria-label="Unmute Daniel's story">Sound off</button>
+          <p>Daniel, grade 11<br><span>Our river experiment</span></p>
+        </article>
+
+        <article class="story">
+          <video muted loop playsinline preload="none" poster="media/img/music.jpg" data-src="media/video/story.mp4"></video>
+          <button class="mute" aria-label="Unmute Priya's story">Sound off</button>
+          <p>Priya, grade 7<br><span>My first concert</span></p>
+        </article>
+
+        <article class="story">
+          <video muted loop playsinline preload="none" poster="media/img/garden.jpg" data-src="media/video/story.mp4"></video>
+          <button class="mute" aria-label="Unmute Leo's story">Sound off</button>
+          <p>Leo, grade 5<br><span>Growing pumpkins</span></p>
+        </article>
+
+        <article class="story">
+          <video muted loop playsinline preload="none" poster="media/img/sports.jpg" data-src="media/video/story.mp4"></video>
+          <button class="mute" aria-label="Unmute Sara's story">Sound off</button>
+          <p>Sara, grade 12<br><span>Captain of the football team</span></p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 7. CAMPUS -->
+    <section class="campus" id="campus">
+
+      <h2>Campus</h2>
+
+      <div class="grid">
+
+        <figure class="tile t-a">
+          <img src="media/img/campus.jpg" alt="Global Trust School campus" loading="lazy">
+          <figcaption>Observatory</figcaption>
+        </figure>
+
+        <figure class="tile t-b">
+          <img src="media/img/lab.jpg" alt="Students in the maker lab" loading="lazy">
+          <figcaption>Maker lab</figcaption>
+        </figure>
+
+        <figure class="tile t-c">
+          <img src="media/img/garden.jpg" alt="School gardens" loading="lazy">
+          <figcaption>Gardens</figcaption>
+        </figure>
+
+        <figure class="tile t-d">
+          <img src="media/img/library.jpg" alt="Global Trust School library" loading="lazy">
+          <figcaption>Library</figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- 8. NUMBERS BAND -->
+    <section class="band">
+
+      <div class="band-video">
+        <video data-play muted loop playsinline preload="metadata" poster="media/img/classroom.jpg">
+          <source src="media/video/tour.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="band-in">
+
+        <div>
+          <b>300+</b>
+          <span>students enrolled across classes and growing</span>
+        </div>
+
+        <div>
+          <b data-count="9">0</b>
+          <span>grades from Foundational Stage to Grade IX</span>
+        </div>
+
+        <div>
+          <b data-count="2">0</b>
+          <span>years of dedicated academic growth</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 9. APPLICATION -->
+    <section class="apply" id="apply">
+
+      <h2>Admissions are now open for the upcoming academic year.</h2>
+
+      <a class="cta" href="mailto:contact.gts.edu@gmail.com">
+        Enquire About Admissions
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="foot">
+    Global Trust School &middot; Affiliated to CBSE &middot; Managed by Global Educational and Charitable Trust &middot; &copy; 2026
+  </footer>
+
+  <!-- THREE.JS (3D model) AND GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- MAIN ANIMATIONS -->
+  <script src="model.js"></script>
+  <script src="script.js"></script>
+
+
+</body>
+</html>
